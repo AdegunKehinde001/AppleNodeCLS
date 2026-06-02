@@ -13,6 +13,7 @@ mongoose
   .catch((err) => console.log(err));
 
 app.use("/auth", require("./routes/authRoutes"));
+app.use("/notes", require("./routes/noteRoutes"));
 app.listen(port, () => {
   console.log(`server is at work on ${port}`);
 });
